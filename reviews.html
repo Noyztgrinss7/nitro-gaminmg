@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer Nitro | Press & Gamer Reviews</title>
+    <meta name="description" content="See why critics and 2,400+ gamers rate the Acer Nitro series 9.4/10 for RTX gaming value.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="bubbles-container"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 15.5V8.5L15.5 15.5V8.5" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Nitro</span>
+        </a>
+        <nav class="nav glass">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="specs.html" class="nav-item">Specs</a>
+            <a href="cooling.html" class="nav-item">Cooling</a>
+            <a href="display.html" class="nav-item">Display</a>
+            <a href="reviews.html" class="nav-item active">Reviews</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-pill-btn" id="theme-pill-btn" type="button">
+                <span class="theme-dot"></span>
+                <span id="theme-pill-label">Nitro V 15</span>
+            </button>
+            <a href="configure.html" class="contact-btn">Configure</a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <div class="leaves-container">
+                <div class="leaf l1"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l2"><canvas width="220" height="220"></canvas></div>
+                <div class="leaf l3"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l4"><canvas width="200" height="200"></canvas></div>
+            </div>
+
+            <div class="hero-left">
+                <h1 class="main-title">
+                    <span class="outline">9.4</span><br>
+                    Rated
+                </h1>
+                <p class="description" id="review-quote">
+                    "The undisputed price-to-performance gaming <br>
+                    champion of 2025 — whisper-cool under load <br>
+                    and effortlessly fast." — TechRadar
+                </p>
+                <div class="cta-group">
+                    <a href="configure.html" class="primary-btn">
+                        Build Yours
+                        <span class="plus-icon">+</span>
+                    </a>
+                </div>
+                <div class="award-badge">
+                    <div class="award-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z" stroke="#fbcfe8" stroke-width="1.8" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="award-text">
+                        <span class="award-title">VERIFIED GAMERS</span>
+                        <span class="award-subtitle">4.8 ★ (2,400+ REVIEWS)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="berries-container-bg">
+                <div class="berry b7"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b8"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b9"><canvas width="160" height="160"></canvas></div>
+            </div>
+
+            <div class="hero-center">
+                <canvas id="product-model" data-hero-mode="trophy" class="main-product-3d" aria-label="Acer Nitro 3D Award Trophy"></canvas>
+            </div>
+
+            <div class="berries-container">
+                <div class="berry b1"><canvas width="260" height="260"></canvas></div>
+                <div class="berry b2"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b3"><canvas width="280" height="280"></canvas></div>
+                <div class="berry b4"><canvas width="200" height="200"></canvas></div>
+                <div class="berry b5"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b6"><canvas width="240" height="240"></canvas></div>
+            </div>
+
+            <div class="hero-right">
+                <div class="glass-panel-stack">
+                    <div class="glass-metric-card active" data-quote="&quot;The undisputed price-to-performance gaming champion of 2025 — whisper-cool under load.&quot; — TechRadar">
+                        <div class="metric-kicker">TechRadar</div>
+                        <div class="metric-val">4.5 / 5 ★</div>
+                        <div class="metric-sub">Editor's Choice</div>
+                    </div>
+                    <div class="glass-metric-card" data-quote="&quot;Full-wattage RTX graphics with dual-fan thermals that embarrass rigs twice its price.&quot; — Jarrod'sTech">
+                        <div class="metric-kicker">Jarrod'sTech</div>
+                        <div class="metric-val">Best Value</div>
+                        <div class="metric-sub">RTX 40-Series Pick</div>
+                    </div>
+                    <div class="glass-metric-card" data-quote="&quot;Upgrading to 32GB DDR5 and dual NVMe takes five minutes. Built for real gamers.&quot; — LaptopMag">
+                        <div class="metric-kicker">LaptopMag</div>
+                        <div class="metric-val">9.2 / 10</div>
+                        <div class="metric-sub">Upgradability Award</div>
+                    </div>
+                    <div class="glass-metric-card" data-quote="&quot;Runs Cyberpunk 2077 Overdrive and Valorant at locked 240Hz without thermal throttling.&quot; — Community">
+                        <div class="metric-kicker">Owners</div>
+                        <div class="metric-val">97% Rec</div>
+                        <div class="metric-sub">2,400+ Verified</div>
+                    </div>
+                </div>
+
+                <h2 class="side-title">
+                    <span class="outline">Top</span><br>
+                    Pick
+                </h2>
+            </div>
+        </div>
+    </main>
+
+    <svg style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;">
+        <filter id="frosted">
+            <feTurbulence type="fractalNoise" baseFrequency="0.0125" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="80" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script src="js/nitro-engine.js"></script>
+    <script>
+        const quoteEl = document.getElementById('review-quote');
+        document.querySelectorAll('[data-quote]').forEach(card => {
+            card.addEventListener('click', () => {
+                document.querySelectorAll('[data-quote]').forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+                gsap.to(quoteEl, {
+                    opacity: 0,
+                    y: 8,
+                    duration: 0.18,
+                    onComplete: () => {
+                        quoteEl.textContent = card.dataset.quote;
+                        gsap.to(quoteEl, { opacity: 1, y: 0, duration: 0.3 });
+                    }
+                });
+                window.NitroEngine.triggerPulseSpin();
+            });
+        });
+    </script>
+</body>
+</html>

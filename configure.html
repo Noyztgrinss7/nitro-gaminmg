@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer Nitro | Configure Your Rig</title>
+    <meta name="description" content="Configure your Acer Nitro V 15 or Nitro 16 Pro with custom DDR5 RAM and PCIe Gen 4 storage.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="bubbles-container"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 15.5V8.5L15.5 15.5V8.5" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Nitro</span>
+        </a>
+        <nav class="nav glass">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="specs.html" class="nav-item">Specs</a>
+            <a href="cooling.html" class="nav-item">Cooling</a>
+            <a href="display.html" class="nav-item">Display</a>
+            <a href="reviews.html" class="nav-item">Reviews</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-pill-btn" id="theme-pill-btn" type="button">
+                <span class="theme-dot"></span>
+                <span id="theme-pill-label">Nitro V 15</span>
+            </button>
+            <a href="configure.html" class="contact-btn active">Configure</a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <div class="leaves-container">
+                <div class="leaf l1"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l2"><canvas width="220" height="220"></canvas></div>
+                <div class="leaf l3"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l4"><canvas width="200" height="200"></canvas></div>
+            </div>
+
+            <div class="hero-left">
+                <h1 class="main-title">
+                    <span class="outline">Build</span><br>
+                    Yours
+                </h1>
+                <p class="description" id="build-summary">
+                    Nitro V 15 • RTX 4060 • 16GB DDR5 • 512GB NVMe <br>
+                    Ships ready in 48 hours with Nitro Care.
+                </p>
+                <div class="price-readout" id="total-price">$999</div>
+                <div class="cta-group">
+                    <button class="primary-btn" id="reserve-btn" type="button">
+                        Reserve Build
+                        <span class="plus-icon">+</span>
+                    </button>
+                </div>
+                <div class="award-badge">
+                    <div class="award-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L19 5V11C19 16 16 20 12 22C8 20 5 16 5 11V5L12 2Z" stroke="#fbcfe8" stroke-width="1.8" />
+                            <path d="M9 12L11 14L15 10" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="award-text">
+                        <span class="award-title">2-YEAR NITRO CARE</span>
+                        <span class="award-subtitle">EXPRESS SHIPPING INCLUDED</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="berries-container-bg">
+                <div class="berry b7"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b8"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b9"><canvas width="160" height="160"></canvas></div>
+            </div>
+
+            <div class="hero-center">
+                <canvas id="product-model" data-hero-mode="laptop" class="main-product-3d" aria-label="Configured Acer Nitro 3D Laptop"></canvas>
+            </div>
+
+            <div class="berries-container">
+                <div class="berry b1"><canvas width="260" height="260"></canvas></div>
+                <div class="berry b2"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b3"><canvas width="280" height="280"></canvas></div>
+                <div class="berry b4"><canvas width="200" height="200"></canvas></div>
+                <div class="berry b5"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b6"><canvas width="240" height="240"></canvas></div>
+            </div>
+
+            <div class="hero-right">
+                <div class="config-group">
+                    <div>
+                        <div class="config-row-label">Chassis &amp; GPU</div>
+                        <div class="config-pills">
+                            <button class="config-pill active" data-chassis="classic" data-price="999" type="button">Nitro V 15 ($999)</button>
+                            <button class="config-pill" data-chassis="blue" data-price="1499" type="button">Nitro 16 Pro ($1,499)</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="config-row-label">DDR5 Memory</div>
+                        <div class="config-pills">
+                            <button class="config-pill active" data-ram="16GB DDR5" data-add="0" type="button">16GB</button>
+                            <button class="config-pill" data-ram="32GB DDR5" data-add="120" type="button">32GB (+$120)</button>
+                            <button class="config-pill" data-ram="64GB DDR5" data-add="280" type="button">64GB (+$280)</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="config-row-label">PCIe Gen 4 Storage</div>
+                        <div class="config-pills">
+                            <button class="config-pill active" data-ssd="512GB NVMe" data-add="0" type="button">512GB</button>
+                            <button class="config-pill" data-ssd="1TB NVMe" data-add="90" type="button">1TB (+$90)</button>
+                            <button class="config-pill" data-ssd="2TB NVMe" data-add="210" type="button">2TB (+$210)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="side-title">
+                    <span class="outline">Ready</span><br>
+                    Now
+                </h2>
+            </div>
+        </div>
+    </main>
+
+    <div class="status-toast" id="status-toast"></div>
+
+    <svg style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;">
+        <filter id="frosted">
+            <feTurbulence type="fractalNoise" baseFrequency="0.0125" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="80" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script src="js/nitro-engine.js"></script>
+    <script>
+        const state = {
+            chassis: window.NitroEngine.getFlavor(),
+            basePrice: window.NitroEngine.getFlavor() === 'blue' ? 1499 : 999,
+            ram: '16GB DDR5',
+            ramAdd: 0,
+            ssd: '512GB NVMe',
+            ssdAdd: 0
+        };
+
+        function updateSummary() {
+            const name = state.chassis === 'blue' ? 'Nitro 16 Pro • RTX 4070' : 'Nitro V 15 • RTX 4060';
+            const total = state.basePrice + state.ramAdd + state.ssdAdd;
+            document.getElementById('build-summary').innerHTML =
+                `${name} • ${state.ram} • ${state.ssd} <br>Ships ready in 48 hours with Nitro Care.`;
+            document.getElementById('total-price').textContent = `$${total.toLocaleString()}`;
+            document.querySelectorAll('[data-chassis]').forEach(b => {
+                b.classList.toggle('active', b.dataset.chassis === state.chassis);
+            });
+        }
+        updateSummary();
+
+        document.addEventListener('nitro:themechange', (e) => {
+            state.chassis = e.detail.flavor;
+            state.basePrice = e.detail.flavor === 'blue' ? 1499 : 999;
+            updateSummary();
+        });
+
+        document.querySelectorAll('[data-chassis]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                state.chassis = btn.dataset.chassis;
+                state.basePrice = parseInt(btn.dataset.price, 10);
+                updateSummary();
+                window.NitroEngine.switchFlavor(state.chassis);
+            });
+        });
+
+        document.querySelectorAll('[data-ram]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('[data-ram]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.ram = btn.dataset.ram;
+                state.ramAdd = parseInt(btn.dataset.add, 10);
+                updateSummary();
+                window.NitroEngine.triggerPulseSpin();
+            });
+        });
+
+        document.querySelectorAll('[data-ssd]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('[data-ssd]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.ssd = btn.dataset.ssd;
+                state.ssdAdd = parseInt(btn.dataset.add, 10);
+                updateSummary();
+                window.NitroEngine.triggerPulseSpin();
+            });
+        });
+
+        const toast = document.getElementById('status-toast');
+        let toastTimer = null;
+        document.getElementById('reserve-btn').addEventListener('click', () => {
+            const total = state.basePrice + state.ramAdd + state.ssdAdd;
+            const model = state.chassis === 'blue' ? 'Nitro 16 Pro' : 'Nitro V 15';
+            toast.textContent = `Reserved: ${model} (${state.ram}, ${state.ssd}) — $${total.toLocaleString()}`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 3600);
+            window.NitroEngine.triggerPulseSpin();
+        });
+    </script>
+</body>
+</html>

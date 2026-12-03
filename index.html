@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer Nitro | Pure Zero-Compromise Gaming</title>
+    <meta name="description" content="Experience the raw, hyper-cooled power of the Acer Nitro Gaming Laptop. Desktop-grade RTX performance, zero compromise.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="bubbles-container"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 15.5V8.5L15.5 15.5V8.5" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Nitro</span>
+        </a>
+        <nav class="nav glass">
+            <a href="index.html" class="nav-item active">Home</a>
+            <a href="specs.html" class="nav-item">Specs</a>
+            <a href="cooling.html" class="nav-item">Cooling</a>
+            <a href="display.html" class="nav-item">Display</a>
+            <a href="reviews.html" class="nav-item">Reviews</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-pill-btn" id="theme-pill-btn" type="button" title="Switch Nitro Edition">
+                <span class="theme-dot"></span>
+                <span id="theme-pill-label">Nitro V 15</span>
+            </button>
+            <a href="configure.html" class="contact-btn">Configure</a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <div class="leaves-container">
+                <div class="leaf l1"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l2"><canvas width="220" height="220"></canvas></div>
+                <div class="leaf l3"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l4"><canvas width="200" height="200"></canvas></div>
+            </div>
+
+            <div class="hero-left">
+                <h1 class="main-title large-animation-1">
+                    <span class="outline">Pure</span><br>
+                    Power
+                </h1>
+                <p class="description">
+                    Unleash desktop-grade RTX 40-Series graphics. <br>
+                    Hyper-cooled speed redefined in every frame — <br>
+                    all in one stealth chassis.
+                </p>
+                <div class="cta-group">
+                    <a href="configure.html" class="primary-btn">
+                        Shop Now
+                        <span class="plus-icon">+</span>
+                    </a>
+                </div>
+                <div class="award-badge">
+                    <div class="award-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="award-text">
+                        <span class="award-title">DESIGN AWARDS</span>
+                        <span class="award-subtitle">GAMING LAPTOP 2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="berries-container-bg">
+                <div class="berry b7"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b8"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b9"><canvas width="160" height="160"></canvas></div>
+            </div>
+
+            <div class="hero-center">
+                <canvas id="product-model" data-hero-mode="laptop" class="main-product-3d" aria-label="Acer Nitro Gaming Laptop 3D Model"></canvas>
+            </div>
+
+            <div class="berries-container">
+                <div class="berry b1"><canvas width="260" height="260"></canvas></div>
+                <div class="berry b2"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b3"><canvas width="280" height="280"></canvas></div>
+                <div class="berry b4"><canvas width="200" height="200"></canvas></div>
+                <div class="berry b5"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b6"><canvas width="240" height="240"></canvas></div>
+            </div>
+
+            <div class="hero-right">
+                <div class="product-carousel">
+                    <div class="carousel-cards">
+                        <div class="card active" data-flavor="classic">
+                            <img id="card-img-classic" alt="Nitro V 15 Emerald">
+                            <div class="card-info">
+                                <span>Nitro V 15</span>
+                                <span>$999</span>
+                            </div>
+                        </div>
+                        <div class="card" data-flavor="blue">
+                            <img id="card-img-blue" alt="Nitro 16 Pro Cobalt" style="filter: brightness(0.82);">
+                            <div class="card-info">
+                                <span>Nitro 16 Pro</span>
+                                <span>$1,499</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="nav-arrow" id="prev-card" aria-label="Previous edition">←</button>
+                        <button class="nav-arrow" id="next-card" aria-label="Next edition">→</button>
+                    </div>
+                </div>
+                <h2 class="side-title large-animation-1">
+                    <span class="outline">Hyper</span><br>
+                    Fast
+                </h2>
+            </div>
+        </div>
+    </main>
+
+    <svg style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;">
+        <filter id="frosted">
+            <feTurbulence type="fractalNoise" baseFrequency="0.0125" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="80" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script src="js/nitro-engine.js"></script>
+</body>
+</html>

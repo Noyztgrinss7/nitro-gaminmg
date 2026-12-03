@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer Nitro | 165Hz & 240Hz IPS Display</title>
+    <meta name="description" content="Explore the 165Hz and 240Hz QHD+ IPS displays with 3ms Overdrive, 100% sRGB, and NVIDIA G-SYNC.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="bubbles-container"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 15.5V8.5L15.5 15.5V8.5" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Nitro</span>
+        </a>
+        <nav class="nav glass">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="specs.html" class="nav-item">Specs</a>
+            <a href="cooling.html" class="nav-item">Cooling</a>
+            <a href="display.html" class="nav-item active">Display</a>
+            <a href="reviews.html" class="nav-item">Reviews</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-pill-btn" id="theme-pill-btn" type="button">
+                <span class="theme-dot"></span>
+                <span id="theme-pill-label">Nitro V 15</span>
+            </button>
+            <a href="configure.html" class="contact-btn">Configure</a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <div class="leaves-container">
+                <div class="leaf l1"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l2"><canvas width="220" height="220"></canvas></div>
+                <div class="leaf l3"><canvas width="180" height="180"></canvas></div>
+                <div class="leaf l4"><canvas width="200" height="200"></canvas></div>
+            </div>
+
+            <div class="hero-left">
+                <h1 class="main-title">
+                    <span class="outline">Razor</span><br>
+                    Sharp
+                </h1>
+                <p class="description">
+                    Ultra-smooth 165Hz & 240Hz IPS panels with <br>
+                    3ms overdrive response time, NVIDIA G-SYNC, and <br>
+                    100% cinema-grade color accuracy.
+                </p>
+                <div class="cta-group">
+                    <button class="primary-btn" id="switch-panel-btn" type="button">
+                        Toggle 165/240Hz
+                        <span class="plus-icon">+</span>
+                    </button>
+                </div>
+                <div class="award-badge">
+                    <div class="award-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="4" width="20" height="14" rx="2" stroke="#fbcfe8" stroke-width="2" />
+                            <path d="M8 21H16M12 18V21" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="award-text">
+                        <span class="award-title">NVIDIA G-SYNC READY</span>
+                        <span class="award-subtitle">ADVANCED OPTIMUS MUX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="berries-container-bg">
+                <div class="berry b7"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b8"><canvas width="160" height="160"></canvas></div>
+                <div class="berry b9"><canvas width="160" height="160"></canvas></div>
+            </div>
+
+            <div class="hero-center">
+                <canvas id="product-model" data-hero-mode="display" class="main-product-3d" aria-label="Acer Nitro 3D Display Panel"></canvas>
+            </div>
+
+            <div class="berries-container">
+                <div class="berry b1"><canvas width="260" height="260"></canvas></div>
+                <div class="berry b2"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b3"><canvas width="280" height="280"></canvas></div>
+                <div class="berry b4"><canvas width="200" height="200"></canvas></div>
+                <div class="berry b5"><canvas width="180" height="180"></canvas></div>
+                <div class="berry b6"><canvas width="240" height="240"></canvas></div>
+            </div>
+
+            <div class="hero-right">
+                <div class="glass-panel-stack">
+                    <div class="glass-metric-card active" data-hz="classic">
+                        <div class="metric-kicker">Refresh Rate</div>
+                        <div class="metric-val" id="disp-hz">165Hz IPS</div>
+                        <div class="metric-sub" id="disp-res">1920 × 1080 FHD</div>
+                    </div>
+                    <div class="glass-metric-card" data-hz="blue">
+                        <div class="metric-kicker">Pro Panel</div>
+                        <div class="metric-val">240Hz QHD+</div>
+                        <div class="metric-sub">2560 × 1600 (16:10)</div>
+                    </div>
+                    <div class="glass-metric-card">
+                        <div class="metric-kicker">Response</div>
+                        <div class="metric-val">3ms GTG</div>
+                        <div class="metric-sub">Zero Ghosting Overdrive</div>
+                    </div>
+                    <div class="glass-metric-card">
+                        <div class="metric-kicker">Color Space</div>
+                        <div class="metric-val">100% sRGB</div>
+                        <div class="metric-sub">400 Nits Anti-Glare</div>
+                    </div>
+                </div>
+
+                <h2 class="side-title">
+                    <span class="outline">True</span><br>
+                    Motion
+                </h2>
+            </div>
+        </div>
+    </main>
+
+    <svg style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;">
+        <filter id="frosted">
+            <feTurbulence type="fractalNoise" baseFrequency="0.0125" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="80" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script src="js/nitro-engine.js"></script>
+    <script>
+        function syncDisplayCards(flavor) {
+            const isBlue = flavor === 'blue';
+            document.getElementById('disp-hz').textContent = isBlue ? '240Hz QHD+' : '165Hz IPS';
+            document.getElementById('disp-res').textContent = isBlue ? '2560 × 1600 (16:10)' : '1920 × 1080 FHD';
+            document.querySelectorAll('[data-hz]').forEach(c => {
+                c.classList.toggle('active', c.dataset.hz === flavor);
+            });
+        }
+        syncDisplayCards(window.NitroEngine.getFlavor());
+        document.addEventListener('nitro:themechange', (e) => syncDisplayCards(e.detail.flavor));
+
+        document.getElementById('switch-panel-btn').addEventListener('click', () => {
+            const next = window.NitroEngine.getFlavor() === 'blue' ? 'classic' : 'blue';
+            window.NitroEngine.switchFlavor(next);
+        });
+        document.querySelectorAll('[data-hz]').forEach(card => {
+            card.addEventListener('click', () => window.NitroEngine.switchFlavor(card.dataset.hz));
+        });
+    </script>
+</body>
+</html>
